@@ -1,0 +1,77 @@
+project_id = "feahugamyuccmcrdrzgq"
+
+[functions.admin-ping]
+verify_jwt = true
+
+[functions.chatgpt-assistant]
+verify_jwt = true
+
+[functions.analytics-insights]
+verify_jwt = true
+
+[functions.create-checkout]
+verify_jwt = true
+
+[functions.customer-portal]
+verify_jwt = true
+
+[functions.check-subscription]
+verify_jwt = true
+
+[functions.create-payment]
+verify_jwt = true
+
+[functions.workspace-invite]
+verify_jwt = true
+
+[functions.workspace-member-update]
+verify_jwt = true
+
+[functions.workspace-member-remove]
+verify_jwt = true
+
+[functions.workspace-invite-link]
+verify_jwt = true
+
+[functions.secure-storage-url]
+verify_jwt = true
+
+[functions.secure-cleanup]
+verify_jwt = true
+
+[functions.admin-add-admin]
+verify_jwt = true
+
+[functions.admin-remove-admin]
+verify_jwt = true
+
+[functions.admin-grant-access]
+verify_jwt = true
+
+[functions.admin-revoke-access]
+verify_jwt = true
+
+[functions.admin-invite-user]
+verify_jwt = true
+
+[functions.admin-list-admins]
+verify_jwt = true
+
+[functions.admin-list-privileged]
+verify_jwt = true
+
+# Google Calendar integration temporarily disabled for security review
+# [functions.calendar-oauth-start]
+# verify_jwt = true
+
+# [functions.calendar-oauth-callback]
+# verify_jwt = false
+
+# [functions.calendar-sync]
+# verify_jwt = true
+
+# [functions.calendar-disconnect]
+# verify_jwt = true
+
+# [functions.google-oauth]
+# verify_jwt = true
